@@ -8,6 +8,7 @@
 #### Jonathan Jean  
 #### Lily Reyes 
 #### Timothy Swango
+#### Instr. Joshua Fox
 
 ## Introduction
 **Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
