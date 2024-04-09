@@ -1,5 +1,8 @@
 # Welcome to the Gator Engine Wiki!
 
+## About Us
+#### [TBD](https://...#)  
+
 ## Introduction
 **Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
   
@@ -24,9 +27,7 @@ For those ready to take on scripting and who want to add more complexity to thei
 
 ## Documentation
 Deep Dive: Explore our documentation for a comprehensive understanding our motivations for creating the Game Engine, how it was put together and what are its capabilities.  
-#### [Interface Overview](https://...#)  
-#### [Creating Game Elements](https://...#)  
-#### [Advanced Features & Lua Scripting](https://...#)  
+#### [TBD](https://...#)  
 
 ### Support Resources  
 Find FAQs, troubleshooting tips, and community advice.
