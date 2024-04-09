@@ -14,7 +14,7 @@
 **Lua Scripting:** Incorporates Lua scripting capabilities for advanced learners, offering a gateway to more complex game development concepts.
 
 ## Getting Started
-### Tutorial
+#### Tutorial
 **Begin Your Journey by Learning from Us:** Jump into our step-by-step tutorial to start creating your first game!  
 #### [Getting Started with Gator Engine](https://...#)  
 A guide for beginners.  
