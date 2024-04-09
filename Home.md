@@ -27,7 +27,9 @@ Deep Dive: Explore our documentation for a comprehensive understanding our motiv
 #### [Interface Overview](https://...#)  
 #### [Creating Game Elements](https://...#)  
 #### [Advanced Features & Lua Scripting](https://...#)  
-**Support Resources:** Find FAQs, troubleshooting tips, and community advice.
+
+### Support Resources  
+Find FAQs, troubleshooting tips, and community advice.
 
 
 
