@@ -16,6 +16,8 @@
 
 ## Our Mission
 **Fostering Creativity:** Empower young aspiring game designers to design and develop their own 2D side-scrolling games using an intuitive interface.
+
+## Glossary
 **Enhancing STEM Education:** We want use game design as vehicle for making STEM subjects more accessible and fun, encouraging critical thinking and problem-solving skills.
 
 ## Engine Features
