@@ -1,7 +1,13 @@
 # Welcome to the Gator Engine Wiki!
 
 ## About Us
-#### [Meet the Team](https://github.com/Argus74/GatorEngine/wiki/About-Us#)  
+### Meet the Team
+
+#### Alexandra Cornide Huber  
+#### Alec Dishchuk
+#### Jonathan Jean  
+#### Lily Reyes 
+#### Timothy Swango
 
 ## Introduction
 **Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
