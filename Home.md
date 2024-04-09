@@ -9,8 +9,8 @@
 **Enhancing STEM Education:** We want use game design as vehicle for making STEM subjects more accessible and fun, encouraging critical thinking and problem-solving skills.
 
 ## Engine Features
-### User-Friendly Interface: Utilizes drag-and-drop functionality, selection tools, and simple text input for effortless game level design.
-### Lua Scripting: Incorporates Lua scripting capabilities for advanced learners, offering a gateway to more complex game development concepts.
+**User-Friendly Interface:** Utilizes drag-and-drop functionality, selection tools, and simple text input for effortless game level design.
+**Lua Scripting:** Incorporates Lua scripting capabilities for advanced learners, offering a gateway to more complex game development concepts.
 
 ## Getting Started
 ### Tutorial
