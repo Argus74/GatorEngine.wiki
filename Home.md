@@ -16,7 +16,7 @@
 ## Getting Started
 #### Tutorial
 **Begin Your Journey by Learning from Us:** Jump into our step-by-step tutorial to start creating your first game!  
-#### [Getting Started with Gator Engine](https://...#)  
+#### [Getting Started with Gator Engine](https://github.com/Argus74/GatorEngine/wiki/Getting-Started-with-Gator-Engine#)  
 A guide for beginners.  
 #### [Diving Into Lua Scripting](https://...#)  
 For those ready to take on scripting and who want to add more complexity to their games.  
