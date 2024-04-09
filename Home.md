@@ -1,7 +1,7 @@
 # Welcome to the Gator Engine Wiki!
 
 ## About Us
-#### [TBD](https://...#)  
+#### [Meet the Team](https://github.com/Argus74/GatorEngine/wiki/About-Us#)  
 
 ## Introduction
 **Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
