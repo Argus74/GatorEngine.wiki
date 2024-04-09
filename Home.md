@@ -1,7 +1,7 @@
 # Welcome to the Gator Engine Wiki!
 
 ## Introduction
-**Gator Engine:** A specialized 2D game engine designed specifically for middle school students.
+**Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
 **Purpose:** To offer an easy and accessible pathway into the world of game design and development, fostering a new generation of game innovators.
 
 ## Our Mission
