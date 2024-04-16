@@ -14,6 +14,8 @@ The character controlled and played by the human player in a video game.
 #### saved game
 A file that stores the state of the game, allowing the player to shut down the game and then later restart and load the saved game state.
 
+#### WASD keys
+
 #### spawn
 The place where a character is placed in the game world. 
 
