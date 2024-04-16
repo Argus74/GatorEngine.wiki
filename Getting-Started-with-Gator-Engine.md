@@ -16,6 +16,6 @@ Sometimes you want to keep what you have, but you don't want to use it right now
 Health adds challenge to the game. Use a health bar to keep track.
 ![Enabling|Disabling Game Objects](https://drive.google.com/uc?id=1avNZv60gndituzZ302B8wOn3HeM9ZZUa)
 ## Saving the Game
-Your last scene is automatically saved during the game. So keep working where you left off.
+Your last scene is automatically saved during the game development process. So keep working where you left off.
 ![Enabling|Disabling Game Objects](https://drive.google.com/uc?id=1u1I10Wp7vL3Iy3w2euaZV9zYQ0dFVmOs)
 ## Scripting to Add Additional Functionalities
