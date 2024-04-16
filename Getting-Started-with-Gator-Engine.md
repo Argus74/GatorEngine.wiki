@@ -11,6 +11,7 @@
 ![Enabling|Disabling Game Objects](https://drive.google.com/uc?id=1bdaT-ANo_aZoKdKEBR4sviDoBQUIi91y)
 ## Simulating Game Objects
 ## Adding a Health Bar
+Use a health bar to add challenge to the game.
 ![Enabling|Disabling Game Objects](https://drive.google.com/uc?id=1avNZv60gndituzZ302B8wOn3HeM9ZZUa)
 ## Saving the Game
 Your last scene is automatically saved during the game. But you can also save a scene yourself.
