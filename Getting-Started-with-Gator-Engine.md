@@ -7,5 +7,7 @@
 ## Adding Sprites to the Scene
 ## Animating a Sprite
 ## Manipulating Game Objects
+## Enabling and Disabling Game Objects
+![Enabling|Disabling Game Objects](https://drive.google.com/uc?id=1bdaT-ANo_aZoKdKEBR4sviDoBQUIi91y)
 ## Simulating Game Objects
 ## Scripting to Add Additional Functionalities
