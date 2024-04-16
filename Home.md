@@ -4,11 +4,11 @@
 ### Meet the Team
 
 Alexandra Cornide Huber  
-Alec Dishchuk
-Jonathan Jean  
-Lily Reyes 
-Timothy Swango
-Instructor Joshua Fox
+Alec Dishchuk  
+Jonathan Jean    
+Lily Reyes   
+Timothy Swango  
+Instructor Joshua Fox  
 
 ## Introduction
 **Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
