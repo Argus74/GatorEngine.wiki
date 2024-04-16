@@ -1,5 +1,5 @@
 ## Game Design Process
-![Process Diagram](https://drive.google.com/uc?id=16bomuM4PGcx7kt-9oVlIw5KtLtIwoqAC?raw=true)
+![Process Diagram](https://drive.google.com/uc?id=16bomuM4PGcx7kt-9oVlIw5KtLtIwoqAC)
 ## Fundamentals of Navigating the UI
 ## Adding the Player to the Scene
 ## Adding Sprites to the Scene
