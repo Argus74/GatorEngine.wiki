@@ -3,12 +3,12 @@
 ## About Us
 ### Meet the Team
 
-#### Alexandra Cornide Huber  
-#### Alec Dishchuk
-#### Jonathan Jean  
-#### Lily Reyes 
-#### Timothy Swango
-#### Instr. Joshua Fox
+Alexandra Cornide Huber  
+Alec Dishchuk
+Jonathan Jean  
+Lily Reyes 
+Timothy Swango
+Instructor Joshua Fox
 
 ## Introduction
 **Gator Engine:** A specialized 2D game engine designed specifically for middle school students.  
@@ -40,8 +40,7 @@ Deep Dive: Explore our documentation for a comprehensive understanding our motiv
 ### Support Resources  
 Find FAQs, troubleshooting tips, and community advice.
 
-## Glossary
-
+## Glossary (https://github.com/Argus74/GatorEngine/wiki/Glossary#)
 
 
 
