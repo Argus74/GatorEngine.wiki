@@ -40,7 +40,8 @@ Deep Dive: Explore our documentation for a comprehensive understanding our motiv
 ### Support Resources  
 Find FAQs, troubleshooting tips, and community advice.
 
-## Glossary (https://github.com/Argus74/GatorEngine/wiki/Glossary#)
+## Glossary 
+#### [Glossary](https://github.com/Argus74/GatorEngine/wiki/Glossary#)
 
 
 
