@@ -28,14 +28,10 @@ Instructor Joshua Fox
 #### Tutorial
 **Begin Your Journey by Learning from Us:** Jump into our step-by-step tutorial to start creating your first game!  
 #### [Getting Started with Gator Engine](https://github.com/Argus74/GatorEngine/wiki/Getting-Started-with-the-Gator-Engine#)  
-A guide for beginners.  
-#### [Diving Into Lua Scripting](https://github.com/Argus74/GatorEngine/wiki/Diving-Into-Lua-Scripting#)  
-For those ready to take on scripting and who want to add more complexity to their games.  
-**Take Off By Creating Your Own Projects:** Work through from start to finish to build a variety of games and learn by doing.
 
 ## Documentation
 Deep Dive: Explore our documentation for a comprehensive understanding our motivations for creating the Game Engine, how it was put together and what are its capabilities.  
-#### [TBD](https://...#)  
+#### [TBD](https://docs.google.com/document/d/1kil04H6KaO2dloLZIoGu63dcj84-2HnCbVvvR5tAmfU/edit#)  
 
 ### Support Resources  
 Find FAQs, troubleshooting tips, and community advice.
