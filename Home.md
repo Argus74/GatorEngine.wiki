@@ -33,9 +33,6 @@ Instructor Joshua Fox
 Deep Dive: Explore our documentation for a comprehensive understanding our motivations for creating the Game Engine, how it was put together and what are its capabilities.  
 #### [Project Documentation](https://docs.google.com/document/d/1kil04H6KaO2dloLZIoGu63dcj84-2HnCbVvvR5tAmfU/edit#)  
 
-### Support Resources  
-Find FAQs, troubleshooting tips, and community advice.
-
 ## Glossary 
 #### [Glossary](https://github.com/Argus74/GatorEngine/wiki/Glossary#)
 
