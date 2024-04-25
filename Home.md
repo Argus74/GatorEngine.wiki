@@ -30,6 +30,9 @@ Instructor Joshua Fox
 **Begin Your Journey by Learning from Us:** Jump into our step-by-step tutorial to start creating your first game!  
 #### [Getting Started with Gator Engine](https://github.com/Argus74/GatorEngine/wiki/Getting-Started-with-the-Gator-Engine#)  
 
+### Tips for  a Better Experience (Potential Bugs and Workarounds)
+
+
 ## Documentation
 Deep Dive: Explore our documentation for a comprehensive understanding our motivations for creating the Game Engine, how it was put together and what are its capabilities.  
 #### [Project Documentation](https://docs.google.com/document/d/1kil04H6KaO2dloLZIoGu63dcj84-2HnCbVvvR5tAmfU/edit#)  
