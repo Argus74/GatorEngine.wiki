@@ -32,7 +32,7 @@ Instructor Joshua Fox
 
 ### Game Dev Pro-Tips
 **Before you dive into making your game, check out these cool tips and tricks to avoid any pesky glitches.
-#### [Known Issues and Workarounds] (https://github.com/Argus74/GatorEngine/wiki/Known-Issues-and-Workarounds#)
+#### [Known Issues and Workarounds](https://github.com/Argus74/GatorEngine/wiki/Known-Issues-and-Workarounds#)
 
 ## Documentation
 Deep Dive: Explore our documentation for a comprehensive understanding our motivations for creating the Game Engine, how it was put together and what are its capabilities.  
