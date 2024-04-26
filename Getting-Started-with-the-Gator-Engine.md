@@ -8,5 +8,6 @@
 Many components are available in the UI for you to use, but you can also create your own scripts.
 
 ### Tips to get started
+Name your file using .lua extension
 
 ![Scripting with Lua](https://drive.google.com/uc?id=1otkX5M2tfUp0Jeyq_vxU_ojnFZ54G2Dm)
