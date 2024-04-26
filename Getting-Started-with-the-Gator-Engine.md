@@ -9,10 +9,10 @@
 
 #### Get comfortable first
 • Drop prefabs into your scene from the insert sections.  
-• Select your game object and then move and scale it by clicking the section to edit game object.  
+• Select your game object and then move and scale it by clicking on the respective button.
 
 #### Customize the level to make it yours
-• Upload your own custom sprites (Background, player, platform tiles, and other game objects).  
+• Upload your own custom sprites (Background, player, platform tile, etc).  
 • Drag and drop them into the scene.  
 • Work with individual game objects, by clicking the game object in the Explorer.  
 
