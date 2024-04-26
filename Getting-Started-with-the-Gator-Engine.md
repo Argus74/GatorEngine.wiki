@@ -19,8 +19,7 @@
 ##### Explore (select your desired game object)
 • You can disable, clone or delete it.  
 • You can also change its properties by going to the properties section.  
-• In the properties section, you can order the layers.   
-  Note: The Layer 1 is displayed first (on the front of the screen).  
+• In the properties section, you can order the layers.    
 • You can also transform the object here using numbers and change the object's velocity.  
 • If the object is an animation, you can change the speed of the animation here too.  
 
